@@ -8,6 +8,7 @@ from analysis import (
     RESULTS_DIR
 )
 
+
 def main():
 
     print("SPIRIT AV-1")
@@ -47,6 +48,7 @@ def main():
     print(table.round(4).to_string(index=False))
 
     plot_graphs(flights)
+
 
 if __name__ == "__main__":
     main()

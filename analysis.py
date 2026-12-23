@@ -8,6 +8,7 @@ DATA_DIR = ROOT / "data"
 RESULTS_DIR = ROOT / "results"
 GRAPHS_DIR = ROOT / "graphs"
 
+
 def load_experiment(height):
 
     file = next(DATA_DIR.glob(f"B2_auto_2_{height}m_*.csv"))
@@ -23,6 +24,7 @@ def load_experiment(height):
     data["acceleration"] = np.gradient(v, t)
 
     return data
+
 
 def compare(height, model, experiment):
 
@@ -50,6 +52,7 @@ def compare(height, model, experiment):
         })
 
     return rows
+
 
 def plot_graphs(flights):
 
